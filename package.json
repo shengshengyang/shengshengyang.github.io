@@ -29,6 +29,7 @@
   "overrides": {
     "stylus": "^0.64.0",
     "glob": "^15.0.9",
-    "jsdom": "~27.0.1"
+    "jsdom": "~27.0.1",
+    "domutils": "^4.1.0"
   }
 }
